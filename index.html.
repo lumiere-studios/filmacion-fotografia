@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bodas & Destinos</title>
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; background: #f9f9f9; color: #222; }
+    header { padding: 2rem; text-align: center; background: #fff; box-shadow: 0 2px 5px rgba(0,0,0,0.1);}
+    header h1 { margin: 0; font-size: 2rem; letter-spacing: 2px; }
+    nav a { margin: 0 15px; text-decoration: none; color: #333; font-weight: bold; }
+    section { padding: 3rem 2rem; max-width: 900px; margin: auto; }
+    h2 { margin-bottom: 1rem; border-bottom: 2px solid #ddd; padding-bottom: .5rem; }
+    .video { text-align: center; margin: 2rem 0; }
+    iframe { width: 100%; max-width: 560px; height: 315px; border: none; border-radius: 10px; }
+    footer { text-align: center; padding: 1rem; background: #fff; font-size: .9rem; color: #555; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Bodas & Destinos</h1>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#paquetes-boda">Paquetes de boda</a>
+      <a href="#internacionales">Internacionales</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </header>
+
+  <section id="inicio">
+    <h2>Inicio</h2>
+    <p>Capturamos el arte y la emoción de tu boda con un estilo minimalista y cinematográfico.</p>
+    <div class="video">
+      <iframe src="https://www.youtube.com/embed/TU_ID_DE_VIDEO" allowfullscreen></iframe>
+    </div>
+  </section>
+
+  <section id="paquetes-boda">
+    <h2>Paquetes de Boda</h2>
+    <p>Aquí describes tus paquetes de boda nacionales.</p>
+  </section>
+
+  <section id="internacionales">
+    <h2>Paquetes Internacionales</h2>
+    <p>Aquí describes los destinos y opciones internacionales.</p>
+  </section>
+
+  <section id="faq">
+    <h2>Preguntas Frecuentes</h2>
+    <p>Respuestas claras y sencillas a las dudas más comunes.</p>
+  </section>
+
+  <footer>
+    © 2025 Bodas & Destinos | Todos los derechos reservados
+  </footer>
+</body>
+</html>
